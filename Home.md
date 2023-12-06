@@ -168,7 +168,7 @@ Transacao --> "5x" Passagem : inclui
 
 ### Casos de Uso Expandidos e Diagramas de atividade
 
-modelo conceitual
+## modelo conceitual
 
 Passagem: representa uma passagem de transporte público. Ela tem os seguintes atributos:
 
@@ -196,7 +196,7 @@ forma_pagamento: a forma de pagamento da compra.
 
 
 
-classes de Analise 
+## classes de Analise 
 Passagem: essa classe representa uma passagem de transporte público. Ela tem os seguintes atributos:
 
 id: um identificador único para cada passagem.
@@ -221,7 +221,7 @@ data: a data da compra.
 forma_pagamento: a forma de pagamento da compra.
 
 
-modelo de classes 
+## modelo de classes 
 
 Passagem: representa uma passagem de transporte público. Ela tem os seguintes atributos:
 
@@ -247,7 +247,7 @@ data: a data da compra.
 forma_pagamento: a forma de pagamento da compra.
 
 
-###Diagrama de Caso de Uso Expandido:
+### Diagrama de Caso de Uso Expandido:
 ![ESSE2](https://github.com/ryankings/EngSoftl/assets/127261627/2a82e847-9bac-4f65-a24c-923c72c71594)
 
 ### Codigo
@@ -267,7 +267,7 @@ rectangle "Aquisição de Passes" {
 }
 @enduml
 
-###Diagrama de Atividade:
+### Diagrama de Atividade:
 ![esse3](https://github.com/ryankings/EngSoftl/assets/127261627/587f658e-7838-4fe5-80aa-c66ba1db126b)
 ### Codigo
 @startuml
