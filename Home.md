@@ -123,7 +123,7 @@ rectangle "Sistema de Recarga de Passes" {
 ## 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio
 ## Representação dos principais objetos e classes do sistema e suas relações.
 
-![](//www.plantuml.com/plantuml/png/VP2nQiCm48PtFSMHtMCN3oMG3ksM8I_m8rsCGBfBfNCf3NttIjJ5nf1gq_7f-t_TiHgApJavdr0hdL9aCQQxetO6UdiPAOejDz7C8rKhKQPbn1AuiDVTECfLIuPNhcTCo4tw3t9ICMo0RxVKkHH8XOS-A1HWUDM2dThYJH_5lbiuDpNNhUS3ISj53McaQrBOMg73c3ZJVIllXfturjUmF5-rCI3mRrHJ_grt69utVnkfS2E_uDPP9mvFduSrlqjycgCxieGvfny0)
+//www.plantuml.com/plantuml/png/VP2nQiCm48PtFSMHtMCN3oMG3ksM8I_m8rsCGBfBfNCf3NttIjJ5nf1gq_7f-t_TiHgApJavdr0hdL9aCQQxetO6UdiPAOejDz7C8rKhKQPbn1AuiDVTECfLIuPNhcTCo4tw3t9ICMo0RxVKkHH8XOS-A1HWUDM2dThYJH_5lbiuDpNNhUS3ISj53McaQrBOMg73c3ZJVIllXfturjUmF5-rCI3mRrHJ_grt69utVnkfS2E_uDPP9mvFduSrlqjycgCxieGvfny0
 
 
 ## codigo
