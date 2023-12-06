@@ -194,7 +194,84 @@ Para os pagamentos online, será necessário capturar os detalhes da transação
 Esse é um modelo inicial e simplificado do sistema c
 
 ### Diagrama de Caso de Uso Expandido:
-![ESSE2](https://github.com/ryankings/EngSoftl/assets/127261627/2a82e847-9bac-4f65-a24c-923c72c71594)
+##Diagrama 1: Interação Inicial do Cliente
+![diagrama 1](https://github.com/ryankings/EngSoftl/assets/127261627/45cbe5d9-1d5a-4fb7-845d-e98402a8e0ef)
+## Codigo
+@startuml
+
+left to right direction
+skinparam packageStyle rectangle
+
+actor Cliente as c
+rectangle "Adquirir Passe de Transporte" {
+  usecase (Selecionar Opção de Compra) as uc1
+  usecase (Compra Presencial) as uc2
+  usecase (Compra Online) as uc3
+
+  c --> uc1 : Inicia
+  uc1 --> uc2 : Escolha presencial
+  uc1 --> uc3 : Escolha online
+}
+
+@enduml
+
+
+##Diagrama 2: Fluxo de Compra Presencial
+![diagrama 2](https://github.com/ryankings/EngSoftl/assets/127261627/d6c6d230-d9af-4946-b7b6-69a4b6044688)
+
+## Codigo
+@startuml
+
+left to right direction
+skinparam packageStyle rectangle
+
+actor Cliente as c
+rectangle "Adquirir Passe de Transporte - Presencial" {
+  usecase (Compra Presencial) as uc2
+  usecase (Selecionar Quantidade) as uc5
+  usecase (Selecionar Forma de Pagamento) as uc6
+  usecase (Confirmar Pagamento) as uc7
+  usecase (Emitir Passe) as uc8
+
+  c --> uc2 : Escolha presencial
+  uc2 --> uc5 : No balcão de atendimento
+  uc5 --> uc6 : Quantidade selecionada
+  uc6 --> uc7 : Forma de pagamento escolhida
+  uc7 --> uc8 : Pagamento confirmado
+  uc8 --> c : Passe emitido
+}
+
+@enduml
+
+##Diagrama 3: Fluxo de Compra Online
+![diagrama 3](https://github.com/ryankings/EngSoftl/assets/127261627/586366f1-3397-494c-abc4-f65edea61bd4)
+
+## Codigo 
+@startuml
+
+left to right direction
+skinparam packageStyle rectangle
+
+actor Cliente as c
+rectangle "Adquirir Passe de Transporte - Online" {
+  usecase (Compra Online) as uc3
+  usecase (Realizar Login/Cadastro) as uc4
+  usecase (Selecionar Quantidade) as uc5
+  usecase (Selecionar Forma de Pagamento) as uc6
+  usecase (Confirmar Pagamento) as uc7
+  usecase (Emitir Passe) as uc8
+
+  c --> uc3 : Escolha online
+  uc3 --> uc4 : Acessar aplicativo
+  uc4 --> uc5 : Login/Cadastro realizado
+  uc5 --> uc6 : Quantidade selecionada
+  uc6 --> uc7 : Forma de pagamento escolhida
+  uc7 --> uc8 : Pagamento confirmado
+  uc8 --> c : Passe emitido
+}
+
+@enduml
+
 
 ### Codigo
 @startuml
