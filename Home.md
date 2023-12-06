@@ -122,7 +122,7 @@ rectangle "Sistema de Recarga de Passes" {
 ### Objetos/Classes
 ## 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio
 ## Representação dos principais objetos e classes do sistema e suas relações.
-
+![Screenshot_1](https://github.com/ryankings/EngSoftl/assets/127261627/13dae040-dcab-43c1-96bf-8febd5b1d427)
 
 
 ## codigo
@@ -153,7 +153,6 @@ class Passagem {
 Cliente --> Transacao : realiza
 Transacao --> "5x" Passagem : inclui
 @enduml
-
 
 
 
