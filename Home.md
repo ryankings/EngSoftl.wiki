@@ -199,31 +199,31 @@ Esse é um modelo inicial e simplificado do sistema c
 ## Codigo
 @startuml
 
-left to right direction
-skinparam packageStyle rectangle
-
 actor Cliente as c
-rectangle "Adquirir Passe de Transporte" {
-  usecase (Selecionar Opção de Compra) as uc1
+rectangle "Adquirir Passe de Transporte - Presencial" {
   usecase (Compra Presencial) as uc2
-  usecase (Compra Online) as uc3
+  usecase (Selecionar Quantidade) as uc5
+  usecase (Selecionar Forma de Pagamento) as uc6
+  usecase (Confirmar Pagamento) as uc7
+  usecase (Emitir Passe) as uc8
 
-  c --> uc1 : Inicia
-  uc1 --> uc2 : Escolha presencial
-  uc1 --> uc3 : Escolha online
+  c --> uc2 : Escolha presencial
+  uc2 --> uc5 : No balcão de atendimento
+  uc5 --> uc6 : Quantidade selecionada
+  uc6 --> uc7 : Forma de pagamento escolhida
+  uc7 --> uc8 : Pagamento confirmado
+  uc8 --> c : Passe emitido
 }
 
 @enduml
 
 
 ## Diagrama 2: Fluxo de Compra Presencial
-![diagrama 2](https://github.com/ryankings/EngSoftl/assets/127261627/d6c6d230-d9af-4946-b7b6-69a4b6044688)
+![d2](https://github.com/ryankings/EngSoftl/assets/127261627/1eb9fc84-58fa-4e55-b613-b17d826fdab4)
+
 
 ## Codigo
 @startuml
-
-left to right direction
-skinparam packageStyle rectangle
 
 actor Cliente as c
 rectangle "Adquirir Passe de Transporte - Presencial" {
@@ -242,6 +242,7 @@ rectangle "Adquirir Passe de Transporte - Presencial" {
 }
 
 @enduml
+
 
 ## Diagrama 3: Fluxo de Compra Online
 ![diagrama 3](https://github.com/ryankings/EngSoftl/assets/127261627/586366f1-3397-494c-abc4-f65edea61bd4)
