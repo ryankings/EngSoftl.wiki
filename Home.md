@@ -193,60 +193,6 @@ passagem_id: o identificador da passagem comprada.
 data: a data da compra.
 forma_pagamento: a forma de pagamento da compra.
 
-
-
-
-## classes de Analise 
-Passagem: essa classe representa uma passagem de transporte público. Ela tem os seguintes atributos:
-
-id: um identificador único para cada passagem.
-tipo: o tipo de passagem (por exemplo, “inteira” ou “meia”).
-valor: o valor da passagem.
-quantidade: a quantidade de passagens adquiridas.
-data: a data da compra da passagem.
-forma_pagamento: a forma de pagamento da passagem (por exemplo, “dinheiro”, “cartão de crédito”, “débito” ou “PIX”).
-Cliente: essa classe representa um cliente da Auto Viação. Ela tem os seguintes atributos:
-
-id: um identificador único para cada cliente.
-nome: o nome do cliente.
-email: o endereço de e-mail do cliente.
-telefone: o número de telefone do cliente.
-endereco: o endereço do cliente.
-Compra: essa classe representa uma compra de passagem. Ela tem os seguintes atributos:
-
-id: um identificador único para cada compra.
-cliente_id: o identificador do cliente que fez a compra.
-passagem_id: o identificador da passagem comprada.
-data: a data da compra.
-forma_pagamento: a forma de pagamento da compra.
-
-
-## modelo de classes 
-
-Passagem: representa uma passagem de transporte público. Ela tem os seguintes atributos:
-
-id: um identificador único para cada passagem.
-tipo: o tipo de passagem (por exemplo, “inteira” ou “meia”).
-valor: o valor da passagem.
-quantidade: a quantidade de passagens adquiridas.
-data: a data da compra da passagem.
-forma_pagamento: a forma de pagamento da passagem (por exemplo, “dinheiro”, “cartão de crédito”, “débito” ou “PIX”).
-Cliente: representa um cliente da Auto Viação. Ela tem os seguintes atributos:
-
-id: um identificador único para cada cliente.
-nome: o nome do cliente.
-email: o endereço de e-mail do cliente.
-telefone: o número de telefone do cliente.
-endereco: o endereço do cliente.
-Compra: representa uma compra de passagem. Ela tem os seguintes atributos:
-
-id: um identificador único para cada compra.
-cliente_id: o identificador do cliente que fez a compra.
-passagem_id: o identificador da passagem comprada.
-data: a data da compra.
-forma_pagamento: a forma de pagamento da compra.
-
-
 ### Diagrama de Caso de Uso Expandido:
 ![ESSE2](https://github.com/ryankings/EngSoftl/assets/127261627/2a82e847-9bac-4f65-a24c-923c72c71594)
 
