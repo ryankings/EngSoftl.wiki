@@ -272,23 +272,6 @@ rectangle "Adquirir Passe de Transporte - Online" {
 @enduml
 
 
-### Codigo
-@startuml
-left to right direction
-actor Cliente as "Cliente"
-
-rectangle "Aquisição de Passes" {
-    usecase (Presencial) as "Adquirir Passes\nPresencialmente"
-    usecase (Online) as "Adquirir Passes\nOnline"
-
-    Cliente --> (Presencial)
-    Cliente --> (Online)
-
-    (Presencial) --> (Atendente) : Realiza\nTransação
-    (Online) --> (Aplicativo) : Realiza\nTransação
-}
-@enduml
-
 ### Diagrama de Atividade:
 ![esse3](https://github.com/ryankings/EngSoftl/assets/127261627/587f658e-7838-4fe5-80aa-c66ba1db126b)
 ### Codigo
