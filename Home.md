@@ -245,13 +245,11 @@ rectangle "Adquirir Passe de Transporte - Presencial" {
 
 
 ## Diagrama 3: Fluxo de Compra Online
-![diagrama 3](https://github.com/ryankings/EngSoftl/assets/127261627/586366f1-3397-494c-abc4-f65edea61bd4)
+![d3](https://github.com/ryankings/EngSoftl/assets/127261627/c19d3656-ac25-4e09-916a-d75a121552c6)
+
 
 ## Codigo 
 @startuml
-
-left to right direction
-skinparam packageStyle rectangle
 
 actor Cliente as c
 rectangle "Adquirir Passe de Transporte - Online" {
