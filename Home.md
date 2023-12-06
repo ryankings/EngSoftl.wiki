@@ -170,28 +170,28 @@ Transacao --> "5x" Passagem : inclui
 
 ## modelo conceitual
 
-Passagem: representa uma passagem de transporte público. Ela tem os seguintes atributos:
+## Cliente:
 
-id: um identificador único para cada passagem.
-tipo: o tipo de passagem (por exemplo, “inteira” ou “meia”).
-valor: o valor da passagem.
-quantidade: a quantidade de passagens adquiridas.
-data: a data da compra da passagem.
-forma_pagamento: a forma de pagamento da passagem (por exemplo, “dinheiro”, “cartão de crédito”, “débito” ou “PIX”).
-Cliente: representa um cliente da Auto Viação. Ela tem os seguintes atributos:
+Atributos: ID do cliente, nome, endereço, informações de contato, forma de pagamento preferencial.
+Passe de Transporte:
 
-id: um identificador único para cada cliente.
-nome: o nome do cliente.
-email: o endereço de e-mail do cliente.
-telefone: o número de telefone do cliente.
-endereco: o endereço do cliente.
-Compra: representa uma compra de passagem. Ela tem os seguintes atributos:
+Atributos: ID do passe, tipo de passe, valor, quantidade disponível.
+Método de Pagamento:
 
-id: um identificador único para cada compra.
-cliente_id: o identificador do cliente que fez a compra.
-passagem_id: o identificador da passagem comprada.
-data: a data da compra.
-forma_pagamento: a forma de pagamento da compra.
+Atributos: Tipo de pagamento (dinheiro, cartão de crédito, débito, PIX).
+Canal de Venda:
+
+## Atributos: Tipo de canal (presencial, online), informações específicas do canal.
+
+## Relacionamentos:
+Um Cliente pode adquirir um ou mais Passe(s) de Transporte.
+Um Cliente pode selecionar um Método de Pagamento para efetuar a compra.
+A aquisição do Passe de Transporte pode ser realizada presencialmente no balcão de atendimento da empresa ou por meio do aplicativo (Canal de Venda).
+
+## Observações Adicionais:
+O sistema deve registrar as transações de compra, incluindo a data, hora, tipo de passe adquirido, método de pagamento selecionado e o cliente envolvido.
+Para os pagamentos online, será necessário capturar os detalhes da transação, como número do cartão (no caso de pagamento com cartão de crédito/débito) ou as informações relevantes para o pagamento via PIX.
+Esse é um modelo inicial e simplificado do sistema c
 
 ### Diagrama de Caso de Uso Expandido:
 ![ESSE2](https://github.com/ryankings/EngSoftl/assets/127261627/2a82e847-9bac-4f65-a24c-923c72c71594)
