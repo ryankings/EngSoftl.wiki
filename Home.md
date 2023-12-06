@@ -122,10 +122,22 @@ rectangle "Sistema de Recarga de Passes" {
 ### Objetos/Classes
 ## 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio
 ## Representação dos principais objetos e classes do sistema e suas relações.
+
+Classes:
+Cliente
+
+Atributos: ID, nome, endereço, informações de pagamento (como número de cartão de crédito/debito e chave PIX), informações de contato, etc.
+Passagem
+
+Atributos: ID, tipo de passe (mensal, diário, semanal), preço, validade, etc.
+Transação
+
+Atributos: ID, data/hora da transação, tipo de pagamento (dinheiro, cartão, PIX), quantidade de passes adquiridos, valor total, etc.
+
 ![Screenshot_1](https://github.com/ryankings/EngSoftl/assets/127261627/13dae040-dcab-43c1-96bf-8febd5b1d427)
 
 
-## codigo
+### Codigo
 
 @startuml
 class Cliente {
@@ -153,6 +165,143 @@ class Passagem {
 Cliente --> Transacao : realiza
 Transacao --> "5x" Passagem : inclui
 @enduml
+
+### Casos de Uso Expandidos e Diagramas de atividade
+
+modelo conceitual
+
+Passagem: representa uma passagem de transporte público. Ela tem os seguintes atributos:
+
+id: um identificador único para cada passagem.
+tipo: o tipo de passagem (por exemplo, “inteira” ou “meia”).
+valor: o valor da passagem.
+quantidade: a quantidade de passagens adquiridas.
+data: a data da compra da passagem.
+forma_pagamento: a forma de pagamento da passagem (por exemplo, “dinheiro”, “cartão de crédito”, “débito” ou “PIX”).
+Cliente: representa um cliente da Auto Viação. Ela tem os seguintes atributos:
+
+id: um identificador único para cada cliente.
+nome: o nome do cliente.
+email: o endereço de e-mail do cliente.
+telefone: o número de telefone do cliente.
+endereco: o endereço do cliente.
+Compra: representa uma compra de passagem. Ela tem os seguintes atributos:
+
+id: um identificador único para cada compra.
+cliente_id: o identificador do cliente que fez a compra.
+passagem_id: o identificador da passagem comprada.
+data: a data da compra.
+forma_pagamento: a forma de pagamento da compra.
+
+
+
+
+classes de Analise 
+Passagem: essa classe representa uma passagem de transporte público. Ela tem os seguintes atributos:
+
+id: um identificador único para cada passagem.
+tipo: o tipo de passagem (por exemplo, “inteira” ou “meia”).
+valor: o valor da passagem.
+quantidade: a quantidade de passagens adquiridas.
+data: a data da compra da passagem.
+forma_pagamento: a forma de pagamento da passagem (por exemplo, “dinheiro”, “cartão de crédito”, “débito” ou “PIX”).
+Cliente: essa classe representa um cliente da Auto Viação. Ela tem os seguintes atributos:
+
+id: um identificador único para cada cliente.
+nome: o nome do cliente.
+email: o endereço de e-mail do cliente.
+telefone: o número de telefone do cliente.
+endereco: o endereço do cliente.
+Compra: essa classe representa uma compra de passagem. Ela tem os seguintes atributos:
+
+id: um identificador único para cada compra.
+cliente_id: o identificador do cliente que fez a compra.
+passagem_id: o identificador da passagem comprada.
+data: a data da compra.
+forma_pagamento: a forma de pagamento da compra.
+
+
+modelo de classes 
+
+Passagem: representa uma passagem de transporte público. Ela tem os seguintes atributos:
+
+id: um identificador único para cada passagem.
+tipo: o tipo de passagem (por exemplo, “inteira” ou “meia”).
+valor: o valor da passagem.
+quantidade: a quantidade de passagens adquiridas.
+data: a data da compra da passagem.
+forma_pagamento: a forma de pagamento da passagem (por exemplo, “dinheiro”, “cartão de crédito”, “débito” ou “PIX”).
+Cliente: representa um cliente da Auto Viação. Ela tem os seguintes atributos:
+
+id: um identificador único para cada cliente.
+nome: o nome do cliente.
+email: o endereço de e-mail do cliente.
+telefone: o número de telefone do cliente.
+endereco: o endereço do cliente.
+Compra: representa uma compra de passagem. Ela tem os seguintes atributos:
+
+id: um identificador único para cada compra.
+cliente_id: o identificador do cliente que fez a compra.
+passagem_id: o identificador da passagem comprada.
+data: a data da compra.
+forma_pagamento: a forma de pagamento da compra.
+
+
+###Diagrama de Caso de Uso Expandido:
+![ESSE2](https://github.com/ryankings/EngSoftl/assets/127261627/2a82e847-9bac-4f65-a24c-923c72c71594)
+
+### Codigo
+@startuml
+left to right direction
+actor Cliente as "Cliente"
+
+rectangle "Aquisição de Passes" {
+    usecase (Presencial) as "Adquirir Passes\nPresencialmente"
+    usecase (Online) as "Adquirir Passes\nOnline"
+
+    Cliente --> (Presencial)
+    Cliente --> (Online)
+
+    (Presencial) --> (Atendente) : Realiza\nTransação
+    (Online) --> (Aplicativo) : Realiza\nTransação
+}
+@enduml
+
+###Diagrama de Atividade:
+![esse3](https://github.com/ryankings/EngSoftl/assets/127261627/587f658e-7838-4fe5-80aa-c66ba1db126b)
+### Codigo
+@startuml
+start
+:Escolher passes;
+if (Presencialmente?) then (sim)
+  :Ir ao balcão de atendimento;
+  :Selecionar quantidade e tipo de passe;
+  :Efetuar pagamento;
+  if (Pagamento em dinheiro?) then (sim)
+    :Realizar pagamento em dinheiro;
+  elseif (Pagamento com cartão?) then (sim)
+    :Processar pagamento com cartão;
+  elseif (Pagamento com PIX?) then (sim)
+    :Efetuar pagamento via PIX;
+  else (não)
+    :Escolher método de pagamento válido;
+  endif
+else (não)
+  :Acessar aplicativo;
+  :Selecionar quantidade e tipo de passe;
+  :Efetuar pagamento;
+  if (Pagamento com cartão?) then (sim)
+    :Processar pagamento com cartão;
+  elseif (Pagamento com PIX?) then (sim)
+    :Efetuar pagamento via PIX;
+  else (não)
+    :Escolher método de pagamento válido;
+  endif
+endif
+:Confirmar transação;
+stop
+@enduml
+
 
 
 
