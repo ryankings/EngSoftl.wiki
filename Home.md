@@ -194,7 +194,7 @@ Para os pagamentos online, será necessário capturar os detalhes da transação
 Esse é um modelo inicial e simplificado do sistema c
 
 ### Diagrama de Caso de Uso Expandido:
-##Diagrama 1: Interação Inicial do Cliente
+## Diagrama 1: Interação Inicial do Cliente
 ![diagrama 1](https://github.com/ryankings/EngSoftl/assets/127261627/45cbe5d9-1d5a-4fb7-845d-e98402a8e0ef)
 ## Codigo
 @startuml
@@ -216,7 +216,7 @@ rectangle "Adquirir Passe de Transporte" {
 @enduml
 
 
-##Diagrama 2: Fluxo de Compra Presencial
+## Diagrama 2: Fluxo de Compra Presencial
 ![diagrama 2](https://github.com/ryankings/EngSoftl/assets/127261627/d6c6d230-d9af-4946-b7b6-69a4b6044688)
 
 ## Codigo
