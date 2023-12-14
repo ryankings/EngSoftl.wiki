@@ -307,7 +307,40 @@ endif
 stop
 @enduml
 
+## Valores  para Fatores de Ajuste (FA):
+Complexidade do banco de dados: 3
+Experiência da equipe: 4
+Reusabilidade de código: 3
+Conformidade com padrões: 4
+Complexidade do sistema: 3
+Restrições de tempo: 2
+Facilidade de uso: 4
 
+## Cálculo dos Fatores de Ajuste (FA)
+FA = 3 + 4 + 3 + 4 + 3 + 2 + 4
+FA = 23
+
+## TCF (Technical Complexity Factor)
+TCF = 0.01 × FA
+TCF = 0.01 × 23
+TCF = 0.23
+
+ ## UCP (Use Case Points)
+Supondo um UUCP anteriormente calculado de 11:
+UCP = 11 × 0.23
+UCP ≈ 2.53
+
+## Cálculo do Tempo de Trabalho Estimado
+uma produtividade da equipe de 3 UCP por hora:
+Tempo de Trabalho = UCP ÷ Produtividade da Equipe
+Tempo de Trabalho ≈ 2.53 ÷ 3
+Tempo de Trabalho ≈ 0.84 horas
+
+## Estimativa do Custo de Desenvolvimento
+ um custo por hora de $100:
+Custo de Desenvolvimento = Tempo de Trabalho × Custo por Hora
+Custo de Desenvolvimento ≈ 0.84 × $100
+Custo de Desenvolvimento ≈ $84
 
 
 
